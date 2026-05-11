@@ -1,0 +1,88 @@
+body {
+  overflow-x: hidden !important;
+}
+
+#header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+}
+#header .logo a {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  text-decoration: none;
+  color: #9A8863;
+}
+#header .logo a span {
+  font-size: 30px;
+  font-weight: 500;
+}
+#header .logo a p {
+  font-size: 14px;
+}
+#header ul li a {
+  color: white;
+  text-decoration: underline;
+  text-decoration: none;
+  padding: 25px 20px;
+  display: inline-block;
+}
+#header ul li a:hover {
+  text-decoration: underline;
+  text-underline-offset: 15px;
+  text-decoration-color: #c9a84c;
+}
+#header .nav-right {
+  display: none;
+}
+
+@media (max-width: 576px) {
+  #header {
+    position: relative;
+  }
+  #header ul {
+    background-color: #2C2C2C;
+    position: absolute;
+    flex-direction: column;
+    top: 100%;
+    width: 60%;
+    right: -100%;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.5s ease-in-out;
+  }
+  #header ul.active {
+    opacity: 1;
+    visibility: visible;
+    right: 0;
+  }
+  #header ul li a {
+    color: white;
+    font-size: 20px;
+    padding: 10px 15px;
+  }
+  #header .nav-right {
+    display: block;
+    font-size: 34px;
+    cursor: pointer;
+  }
+}
+#section-one {
+  position: relative;
+  background-image: url("https://interior-theme.netlify.app/assets/images/architecture.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+#section-one::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(10, 20, 40, 0.5);
+  z-index: 1;
+}/*# sourceMappingURL=style.css.map */
